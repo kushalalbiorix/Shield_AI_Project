@@ -6,13 +6,13 @@ The repository is organized as follows:
 
   src/: Contains the production-ready source code.
   
-  data_format.py: Abstract base class defining the required data structure.
-  
-  data_prep.py: Logic for generating synthetic sensor data and failure labels.
-  
-  train_model.py: Pipeline to process data, train the Decision Tree, and save the model.
-  
-  predict.py: API for loading the saved model and performing real-time predictions.
+    - data_format.py: Abstract base class defining the required data structure.
+    
+    - data_prep.py: Logic for generating synthetic sensor data and failure labels.
+    
+    - train_model.py: Pipeline to process data, train the Decision Tree, and save the model.
+    
+    - predict.py: API for loading the saved model and performing real-time predictions.
   
   models/: Stores the trained model file (maintenance_model.pkl).
   
